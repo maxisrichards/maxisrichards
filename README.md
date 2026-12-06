@@ -4,11 +4,11 @@ I’m the Founder and Creator of [TARGETED.ARMY](https://targeted.army/). Throug
 
 ## Software
 
-- [Local Database Studio](https://localdatabasestudio.com/) opens supported database files, runs read queries, designs schema objects and exports data. [Studio Workflow Guide](https://localstudiodownload.github.io/local-database-studio/)
-- [Database Visualizer](https://databasevisualizer.com/) puts tables, relationships and live database objects on an interactive canvas. [Visualizer Workflow Guide](https://localstudiodownload.github.io/database-visualizer/)
+- [Local Database Studio](https://localdatabasestudio.com/) opens supported database files, runs read queries, designs schema objects and exports data. [Studio Repository](https://github.com/LocalStudioDownload/local-database-studio-app) · [Studio Workflow Guide](https://localstudiodownload.github.io/local-database-studio/)
+- [Database Visualizer](https://databasevisualizer.com/) puts tables, relationships and live database objects on an interactive canvas. [Visualizer Repository](https://github.com/LocalStudioDownload/database-visualizer-app) · [Visualizer Workflow Guide](https://localstudiodownload.github.io/database-visualizer/)
 - The standalone **JSON Visualizer** is in development.
 
-[![Northwind SQL Server architecture and schema in Database Visualizer](https://localstudiodownload.github.io/media/northwind-map.webp)](https://localstudiodownload.github.io/database-schema-visualization/)
+[![Database Visualizer showing the built-in Harborline Supply schema map](https://localstudiodownload.github.io/database-visualizer-app/media/harborline-schema.jpg)](https://localstudiodownload.github.io/database-visualizer-app/)
 
 ## Current Work
 
