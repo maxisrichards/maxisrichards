@@ -1,16 +1,15 @@
-## Hi there 👋
+# Maxis Richards
 
-<!--
-**maxisrichards/maxisrichards** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m the Founder and Creator of [TARGETED.ARMY](https://targeted.army/). Through [Local Studio](https://github.com/LocalStudioDownload), I work on browser tools that let people open and work with files on their own devices.
 
-Here are some ideas to get you started:
+## Software
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Local Database Studio](https://localdatabasestudio.com/) opens supported database files, runs read queries, designs schema objects and exports data. [Studio Workflow Guide](https://localstudiodownload.github.io/local-database-studio/)
+- [Database Visualizer](https://databasevisualizer.com/) puts tables, relationships and live database objects on an interactive canvas. [Visualizer Workflow Guide](https://localstudiodownload.github.io/database-visualizer/)
+- The standalone **JSON Visualizer** is in development.
+
+[![Northwind SQL Server architecture and schema in Database Visualizer](https://localstudiodownload.github.io/media/northwind-map.webp)](https://localstudiodownload.github.io/database-schema-visualization/)
+
+## Current Work
+
+I’m documenting local database workflows, including [supported file formats](https://localstudiodownload.github.io/database-viewers/) and [SQLite paging on a five-million-order sample](https://localstudiodownload.github.io/benchmarks/). I also work with the [Open Technology Movement](https://github.com/otm-org) on technology access and digital independence.
